@@ -7,5 +7,7 @@ fun main(args: Array<String>) {
 }
 
 fun Application.module() {
-    configureRouting()
+    configureSerialization()   // JSON
+    configureStatusPages()     // аккуратные ошибки
+    configureRouting()         // маршруты (CRUD)
 }
